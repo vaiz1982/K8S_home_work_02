@@ -1,0 +1,19 @@
+*.tar.gz
+*.tar
+*.zip
+
+# Kubernetes / kubectl local config
+kubeconfig
+*.kubeconfig
+.kube/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*~
