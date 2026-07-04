@@ -1,0 +1,25 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: k8s-lab-dev
+  namespace: argocd
+
+spec:
+  project: default
+
+  source:
+    repoURL: https://github.com/vaiz1982/K8S_home_work_02.git
+    targetRevision: main
+    path: K8S_home_work_2
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: homework-2
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+
+    syncOptions:
+      - CreateNamespace=true

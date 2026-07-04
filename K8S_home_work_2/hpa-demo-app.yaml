@@ -16,4 +16,10 @@ spec:
         name: cpu
         target:
           type: Utilization
+<<<<<<< HEAD
           averageUtilization: 60
+=======
+          averageUtilization: 60     ## tesing here all the time so 60% no more load on one pod! 
+
+
+>>>>>>> dc71665 (instllArgoCD)
